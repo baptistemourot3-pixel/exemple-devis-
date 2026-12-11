@@ -11,6 +11,13 @@ Petite application mobile (React Native / Expo) pour faire des devis rapidement.
 
 Aucun module externe n'est nécessaire : tout le code est dans `App.js`.
 
+## Version web (la plus simple pour tester)
+
+Ouvre ce lien sur ton téléphone : **https://baptistemourot3-pixel.github.io/exemple-devis-/**
+
+Cette version web (`index.html`) garde tes articles en mémoire sur le téléphone et peut télécharger le devis en PDF.
+Pour l'avoir comme une appli, utilise « Ajouter à l'écran d'accueil » dans le menu du navigateur.
+
 ## L'essayer sur ton téléphone (sans rien installer)
 
 1. Va sur [snack.expo.dev](https://snack.expo.dev).
